@@ -47,4 +47,4 @@ API usage is billed separately from a ChatGPT subscription and can incur charges
 
 - `server.js` — backend API proxy
 - `public/` — website, PWA assets and frontend
-- `.env.example` — environment variable template
+- `.env.example` — environment variable template. 
